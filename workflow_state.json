@@ -1,0 +1,59 @@
+{
+  "agents": [
+    {
+      "agent_id": "698aca1f1fde51ca18699f2e",
+      "name": "Support Ticket Training Assistant",
+      "description": "An AI training assistant that leverages support ticket knowledge to help users learn how to handle customer issues, find solutions, and follow best practices based on historical support data",
+      "model": "openai/gpt-4o-mini",
+      "provider_id": "openai",
+      "temperature": 0.3,
+      "top_p": 0.9,
+      "has_knowledge_base": true,
+      "rag_id": "698aca11de7de278e55d2e99",
+      "rag_name": "supportticketskbhchc",
+      "image_output": false,
+      "voice_output": false,
+      "file_output": false
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "698aca11de7de278e55d2e99",
+      "rag_name": "supportticketskbhchc",
+      "display_name": "support_tickets_kb",
+      "description": "Knowledge base containing historical support tickets for training purposes"
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Training Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "training_agent",
+        "type": "Agent",
+        "label": "Support Ticket Training Assistant",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Training Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "training_agent"
+      },
+      {
+        "source": "training_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "agent_name": "Support Ticket Training Assistant",
+  "agent_id": "698aca1f1fde51ca18699f2e",
+  "test_input": "How should I handle a customer complaint about a delayed order shipment?",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "Guidance on handling customer complaints about delayed order shipments",
+      "data": {
+        "topic": "Handling Delayed Order Shipment Complaints",
+        "common_issue_pattern": "Customers often express frustration when their orders are delayed beyond the expected delivery time, leading to dissatisfaction and increased inquiry volume.",
+        "resolution_steps": [
+          "Acknowledge the customer's complaint and apologize for the inconvenience caused by the delay.",
+          "Provide clear information about the current status of the order and any reasons for the delay, including expected resolution time."
+        ],
+        "best_practices": [
+          "Always keep customers informed about their order status proactively, especially if delays are anticipated.",
+          "Offer a form of compensation or goodwill gesture, such as a discount or a future coupon, to maintain customer loyalty."
+        ],
+        "relevant_examples": [
+          "In a past ticket, a customer reported a delayed shipment. The agent promptly apologized, explained the shipping issues due to bad weather, and offered a 10% discount on their next order, which helped to ease the customer's frustration."
+        ],
+        "additional_notes": "Be empathetic and patient; showing understanding can significantly improve customer satisfaction even in situations of inconvenience."
+      }
+    },
+    "metadata": {
+      "agent_name": "Support Ticket Training Assistant",
+      "timestamp": "2023-10-05T12:00:00Z"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.topic": "string",
+    "result.data.common_issue_pattern": "string",
+    "result.data.resolution_steps": "array",
+    "result.data.best_practices": "array",
+    "result.data.relevant_examples": "array",
+    "result.data.additional_notes": "string"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-10T00:00:00Z"
+}

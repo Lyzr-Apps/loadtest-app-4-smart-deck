@@ -1,0 +1,85 @@
+{
+  "agent_name": "Support Ticket Training Assistant",
+  "agent_id": "698aca1f1fde51ca18699f2e",
+  "agent_purpose": "Help users learn from historical support tickets by providing relevant examples, solutions, and best practices for handling customer support scenarios",
+  "description": "Agent that provides training guidance based on historical support tickets, including common issue patterns, step-by-step resolution procedures, best practices, and relevant real-world examples.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "topic": "string",
+        "common_issue_pattern": "string",
+        "resolution_steps": [
+          "string"
+        ],
+        "best_practices": [
+          "string"
+        ],
+        "relevant_examples": [
+          "string"
+        ],
+        "additional_notes": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "This response serves as a sample for how support training guidance can be structured.",
+      "data": {
+        "topic": "Handling Customer Complaints",
+        "common_issue_pattern": "Customers often express dissatisfaction with product quality or service delays.",
+        "resolution_steps": [
+          "Acknowledge the customer's concern and apologize for the experience.",
+          "Gather specific details about the complaint to understand the issue better."
+        ],
+        "best_practices": [
+          "Use empathetic language to assure the customer their issue is taken seriously.",
+          "Follow up with the customer after the resolution to ensure satisfaction."
+        ],
+        "relevant_examples": [
+          "In a past ticket, a customer complained about receiving a damaged item. The agent acknowledged the issue, apologized, and offered a replacement immediately."
+        ],
+        "additional_notes": "It's important to remain calm and professional, even if the customer is upset."
+      }
+    },
+    "metadata": {
+      "agent_name": "Support Ticket Training Assistant",
+      "timestamp": "2023-10-06T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-10T06:04:31.804460",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "This response serves as a sample for how support training guidance can be structured.",
+      "data": {
+        "topic": "Handling Customer Complaints",
+        "common_issue_pattern": "Customers often express dissatisfaction with product quality or service delays.",
+        "resolution_steps": [
+          "Acknowledge the customer's concern and apologize for the experience.",
+          "Gather specific details about the complaint to understand the issue better."
+        ],
+        "best_practices": [
+          "Use empathetic language to assure the customer their issue is taken seriously.",
+          "Follow up with the customer after the resolution to ensure satisfaction."
+        ],
+        "relevant_examples": [
+          "In a past ticket, a customer complained about receiving a damaged item. The agent acknowledged the issue, apologized, and offered a replacement immediately."
+        ],
+        "additional_notes": "It's important to remain calm and professional, even if the customer is upset."
+      }
+    },
+    "metadata": {
+      "agent_name": "Support Ticket Training Assistant",
+      "timestamp": "2023-10-06T12:00:00Z"
+    }
+  }
+}
